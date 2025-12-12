@@ -1,0 +1,10 @@
+/frontend
+/backend
+/src
+/tests
+/docs
+/database
+/config
+/infra (CI/CD, docker, IaC)
+/design (diagramas BPMN, arquitectura)
+README.md
